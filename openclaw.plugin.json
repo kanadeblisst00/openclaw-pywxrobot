@@ -1,0 +1,9 @@
+{
+  "id": "pywxrobot",
+  "channels": ["pywxrobot"],
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}
